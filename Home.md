@@ -1,6 +1,7 @@
-Welcome to the QuackHead wiki!
+# Welcome to the QuackHead wiki!
 
-Additional hardware needed for the QuackHead PCB
+Additional hardware needed for the QuackHead PCB:
+
 250:1 Micro Metal Gearmotor HPCB 12V with Encoder Back Connector
 https://www.pololu.com/product/5222
 
